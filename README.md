@@ -1,6 +1,6 @@
 # Proyecto SIGSM
 
-**SIGSM (Sistema Informático de Gestión de Servicios Médicos)** es un proyecto escolar de **Ton Software Team** para facilitar el acceso a documentos informativos y encuestas de satisfacción de pacientes del Hospital de Clínicas.
+**SIGSM (Sistema Informático de Gestión de Servicios Médicos)** es un proyecto de egreso de bachillerato de UTU, creao por el equipo **Ton Software Team** para facilitar el acceso a documentos informativos y encuestas de satisfacción de pacientes del Hospital de Clínicas.
 
 ## ¿Qué se puede hacer?
 
